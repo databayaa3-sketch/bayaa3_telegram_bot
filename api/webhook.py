@@ -3,7 +3,7 @@ import json
 from http.server import BaseHTTPRequestHandler
 import urllib.request
 
-BOT_TOKEN = os.environ.get("9025862393:AAGDkrV01Hx-b3TJ7KuIy91yy6-oBSYsZaQ", "")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
 TELEGRAM_API = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 
 
